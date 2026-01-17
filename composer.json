@@ -1,0 +1,14 @@
+{
+    "name": "videoclub/graphql-php",
+    "description": "Proyecto GraphQL en PHP",
+    "require": {
+      	  "webonyx/graphql-php": "^15.29"
+    },
+	"autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
+
+

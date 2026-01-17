@@ -1,0 +1,25 @@
+[
+    {
+        "id": 1,
+        "titulo": "Regreso al Futuro",
+        "anio": 1985,
+        "protagonistas": [
+            "Michael J. Fox",
+            "Christopher Lloyd"
+        ]
+    },
+    {
+        "id": 2,
+        "titulo": "Terminator 2",
+        "anio": 1991,
+        "protagonistas": [
+            "Arnold Schwarzenegger",
+            "Linda Hamilton"
+        ]
+    },
+    {
+        "titulo": "Matrix",
+        "anio": 1999,
+        "id": 3
+    }
+]

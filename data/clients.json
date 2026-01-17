@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "dni": "12345678A",
+    "nombre": "Juan Pérez",
+    "direccion": "Calle Mayor 10",
+    "telefono": "600123123"
+  },
+  {
+    "id": 2,
+    "dni": "87654321B",
+    "nombre": "Ana López",
+    "direccion": "Avenida del Sol 22",
+    "telefono": "699987987"
+  }
+]
+
